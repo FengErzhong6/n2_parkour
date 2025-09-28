@@ -1,0 +1,6 @@
+Sun Sep 21 20:50:44 2025
+WARNING: mju_openResource: unknown file '/home/mmlab/codes/zzj_project/super_stable_stand_cannot_be_defated/engineai_legged_gym-master/resources/robots/N2_0314_3/xml/n2.xml'
+
+Sun Sep 21 20:55:31 2025
+WARNING: mju_openResource: unknown file '/home/mmlab/codes/zzj_project/super_stable_stand_cannot_be_defated/engineai_legged_gym-master/resources/robots/N2_0314_3/xml/n2.xml'
+
